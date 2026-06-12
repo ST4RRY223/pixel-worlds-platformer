@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Worlds Platformer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <div id="hud">
+                <div class="emerald-counter">
+                    💚 <span id="emeraldCount">500</span> Emeralds
+                </div>
+                <button id="dailyRewardBtn" class="btn-daily">🎁 Daily Reward</button>
+                <button id="shopBtn" class="btn-shop">🏪 Shop</button>
+                <button id="inventoryBtn" class="btn-inventory">📦 Inventory</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shop Modal -->
+    <div id="shopModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeShop()">&times;</button>
+            <h2>Item Shop</h2>
+            <div class="shop-tabs">
+                <button class="tab-btn active" onclick="switchTab('common')">🟢 Common</button>
+                <button class="tab-btn" onclick="switchTab('uncommon')">🔵 Uncommon</button>
+                <button class="tab-btn" onclick="switchTab('rare')">🟣 Rare</button>
+                <button class="tab-btn" onclick="switchTab('epic')">🟠 Epic</button>
+                <button class="tab-btn" onclick="switchTab('ultraRare')">🟡 Ultra Rare</button>
+                <button class="tab-btn" onclick="switchTab('legendary')">👑 Legendary</button>
+                <button class="tab-btn" onclick="switchTab('mythical')">✨ Mythical</button>
+                <button class="tab-btn" onclick="switchTab('godly')">⚡ Godly</button>
+                <button class="tab-btn" onclick="switchTab('limitedTime')">⏰ Limited</button>
+                <button class="tab-btn" onclick="switchTab('lock')">🔒 Lock</button>
+            </div>
+            <div id="crateContainer" class="crate-container"></div>
+        </div>
+    </div>
+
+    <!-- Inventory Modal -->
+    <div id="inventoryModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeInventory()">&times;</button>
+            <h2>Inventory</h2>
+            <div id="inventoryGrid" class="inventory-grid"></div>
+        </div>
+    </div>
+
+    <script src="js/audio.js"></script>
+    <script src="js/inventory.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/world.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/ui.js"></script>
+</body>
+</html>

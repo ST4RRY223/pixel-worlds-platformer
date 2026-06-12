@@ -1,0 +1,12 @@
+{
+  "name": "pixel-worlds-platformer",
+  "version": "1.0.0",
+  "description": "A 2D side-scrolling platformer with tile-based building inspired by Pixel Worlds",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo 'Open public/index.html in your browser'"
+  },
+  "keywords": ["platformer", "pixel-art", "tile-based", "game"],
+  "author": "ST4RRY223",
+  "license": "MIT"
+}
